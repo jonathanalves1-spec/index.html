@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instrumentos</title>
+    <!-- Vinculando o arquivo CSS externo -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+     <header>
+        <nav>  
+           <a href="index (1).html">Início</a> 
+           <a href="Histo (1).html">História</a>
+           <a href="famo (1).html">famoso</a>
+           <a href="instr (1).html">instrumentos</a>
+           <a href="arti (1).html">Musicas</a>
+           <a href="atual (1).html">atual</a>
+        </nav>
+    </header>
+
+
+    <main class="container">
+        <h1>Os instrumentos mais utilizado no hip hop</h1>
+
+        <!-- 1. Samplers e Grooveboxes -->
+        <div class="equipamento-som">
+            <h3>Samplers e Grooveboxes</h3>
+            <img src="https://tse1.mm.bing.net/th/id/OIP.mEYRKwjK2ZLqm1djsx0ZQgHaET?r=0&w=1342&h=780&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Sampler de produção">
+            <p>Ferramentas onde o produtor grava e manipula sons de outros instrumentos (como pianos, metais e baixos) para criar uma nova batida.</p>
+        </div>
+
+        <!-- 2. Baterias Eletrônicas -->
+        <div class="equipamento-som">
+            <h3>Baterias Eletrônicas</h3>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaNP22FQ-GoOsIjRYZoNq5loIajlKeixwM8fdEa1D8AQ&s=10" alt="Bateria Eletrônica">
+            <p>Fornecem a base rítmica (bumbo, caixa, pratos). A <strong>Roland TR-808</strong> é a máquina mais famosa, famosa por seus graves sub-sônicos marcantes.</p>
+        </div>
+
+        <!-- 3. Sintetizadores e Teclados -->
+        <div class="equipamento-som">
+            <h3>Sintetizadores e Teclados</h3>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSI2BI-cZDKjnjPCxJnWdGyaAaTwi4gzQtcFRsKM4mcUA&s=10" alt="Sintetizador de estúdio">
+            <p>Usados para criar linhas de baixo, melodias e os famosos "pads" atmosféricos.</p>
+        </div>
+
+        <!-- 4. Toca-discos (Turntables) -->
+        <div class="equipamento-som">
+            <h3>Toca-discos (Turntables)</h3>
+            <img src="https://www.tuntistun.com.br/wp-content/uploads/2021/04/Technics_SL_100C_Easy-Resize.com_.jpg" alt="Toca-discos de DJ">
+            <p>Toca-discos (ou turntables) são equipamentos de áudio que reproduzem discos de vinil. Eles consistem em um prato giratório e um braço com cápsula e agulha.</p>
+        </div>
+
+        <!-- 5. A Voz -->
+        <div class="equipamento-som">
+            <h3>A Voz</h3>
+            <img src="https://static.vecteezy.com/system/resources/thumbnails/055/691/414/small_2x/retro-microphone-on-black-background-podcast-radio-music-broadcasting-studio-vintage-photo.jpeg" alt="Microfone de MC">
+            <p>O próprio flow do MC, usado de forma rítmica como um instrumento de percussão.</p>
+        </div>
+
+    </main>
+
+</body>
+</html>
+<style>
+   /* Configurações Gerais */
+body {
+    background-color: #121212; /* Cor escura voltada para o tema urbano */
+    color: #e0e0e0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* Centralizador da Página */
+.container {
+    width: 90%;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Título Principal */
+h1 {
+    color: #ff0055; /* Rosa Hip-Hop Neon */
+    text-align: center;
+    text-transform: uppercase;
+    font-size: 2em;
+    margin-bottom: 40px;
+}
+
+/* ==========================================================================
+   ESTILIZAÇÃO DA CLASSE .equipamento-som (Box Model completo aplicado)
+   ========================================================================== */
+.equipamento-som {
+    background-color: #1e1e1e;
+    border: 2px solid #333333;   /* Borda */
+    padding: 20px;                /* Espaçamento Interno */
+    margin-bottom: 35px;          /* Margem Externa Inferior (Separação) */
+    border-radius: 8px;           /* Cantos arredondados */
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+/* Combinador Filho Direto (>): Afeta apenas o título h3 interno de cada bloco */
+.equipamento-som > h3 {
+    color: #ffcc00; /* Amarelo Ouro */
+    margin-top: 0;
+    font-size: 1.5em;
+    border-bottom: 1px dashed #ffcc00;
+    padding-bottom: 5px;
+}
+
+/* Seletor de Atributo aplicado nas imagens dentro do bloco */
+.equipamento-som img[src] {
+    display: block;
+    width: 100%;                  /* Força a imagem a preencher a largura */
+    max-width: 400px;             /* Limita para não ficar gigante */
+    height: auto;
+    margin: 15px 0;               /* Margem superior e inferior */
+    border: 2px solid #ff0055;
+}
+
+/* Estilo do parágrafo descritivo */
+.equipamento-som p {
+    line-height: 1.6;
+    color: #cccccc;
+    font-size: 1.05em;
+}
+
+/* Combinador Descendente (Espaço): Destaca tags strong dentro do equipamento */
+.equipamento-som strong {
+    color: #00ffcc; /* Verde Ciano para os termos em destaque */
+    background-color: #2a2a2a;
+    padding: 2px 6px;
+    border-radius: 4px;
+}
+
+/* ==========================================================================
+   ESTILO DO MENU DE NAVEGAÇÃO (HEADER / NAV)
+   ========================================================================== */
+header {
+    background-color: #1a1a1a;
+    border-bottom: 3px solid #ffcc00;
+    padding: 15px 0;
+}
+
+/* Combinador Descendente (Espaço): Formata os links da barra */
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 15px;
+    font-size: 1.1em;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #ff0055; /* Muda de cor ao passar o mouse */
+}
+</style>
